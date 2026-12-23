@@ -129,7 +129,7 @@ public class Incursion implements ClientModInitializer {
         int xi = MathHelper.floor(x), yi = MathHelper.floor(y), zi = MathHelper.floor(z);
         float u = x - xi, v = y - yi, w = z - zi;
         u = u * u * (3 - 2 * u); v = v * v * (3 - 2 * v); w = w * w * (3 - 2 * w);
-        return MathHelper.lerp3(u, v, w,
+        return (float) MathHelper.lerp3(u, v, w,
             hash(xi, yi, zi), hash(xi + 1, yi, zi), hash(xi, yi + 1, zi), hash(xi + 1, yi + 1, zi),
             hash(xi, yi, zi + 1), hash(xi + 1, yi, zi + 1), hash(xi, yi + 1, zi + 1), hash(xi + 1, yi + 1, zi + 1));
     }
