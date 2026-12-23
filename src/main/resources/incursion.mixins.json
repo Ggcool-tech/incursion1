@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "id.galang.incursion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FogMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
